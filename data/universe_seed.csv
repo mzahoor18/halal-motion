@@ -114,7 +114,7 @@ CSL,mnzl
 CSX,both
 CTAS,both
 CTSH,spus
-CTVA,both
+CTVA,mnzl
 CVNA,mnzl
 DAL,mnzl
 DASH,spus
@@ -255,7 +255,7 @@ KHC,mnzl
 KLAC,both
 KMB,both
 KNX,mnzl
-KVUE,both
+KVUE,spus
 KVYO,mnzl
 LEA,mnzl
 LECO,mnzl
@@ -375,7 +375,6 @@ PWR,both
 Q,both
 QCOM,both
 QGEN,mnzl
-QRVO,mnzl
 QXO,mnzl
 RAL,mnzl
 RBA,mnzl
@@ -443,6 +442,7 @@ TEM,mnzl
 TER,both
 TGT,spus
 THO,mnzl
+THRM,mnzl
 TJX,both
 TKR,mnzl
 TMO,both
@@ -457,7 +457,7 @@ TT,both
 TTC,mnzl
 TTD,mnzl
 TTEK,mnzl
-TWLO,mnzl
+TWLO,both
 TXN,both
 TYL,both
 UAL,mnzl
@@ -480,7 +480,7 @@ VMRK,mnzl
 VRSN,both
 VRT,both
 VRTX,both
-VYLR,spus
+VYLR,mnzl
 W,mnzl
 WAB,both
 WAT,both

@@ -461,6 +461,7 @@ TEM,COMPLIANT,NASDAQ,Life Sciences Tools & Services
 TER,COMPLIANT,NASDAQ,Semiconductor Materials & Equipment
 TGT,QUESTIONABLE,NYSE,Consumer Staples Merchandise Retail
 THO,COMPLIANT,NYSE,Automobile Manufacturers
+THRM,COMPLIANT,NASDAQ,Automotive Parts & Equipment
 TJX,COMPLIANT,NYSE,Apparel Retail
 TKR,NON_COMPLIANT,NYSE,Industrial Machinery & Supplies & Components
 TMO,COMPLIANT,NYSE,Life Sciences Tools & Services
@@ -494,7 +495,7 @@ VIK,COMPLIANT,NYSE,"Hotels, Resorts & Cruise Lines"
 VLTO,COMPLIANT,NYSE,Environmental & Facilities Services
 VMC,COMPLIANT,NYSE,Construction Materials
 VMI,COMPLIANT,NYSE,Construction & Engineering
-VMRK,UNKNOWN,,
+VMRK,COMPLIANT,NYSE,Multi-Family Residential REITs
 VRSN,COMPLIANT,NASDAQ,Internet Services & Infrastructure
 VRT,COMPLIANT,NYSE,Electrical Components & Equipment
 VRTX,COMPLIANT,NASDAQ,Biotechnology

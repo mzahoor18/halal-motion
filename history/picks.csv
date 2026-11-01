@@ -251,3 +251,33 @@ run_date,track,variant,ticker,weight,price,stop,status,sector,stop_drop_pct,exch
 2026-10-01,conservative,mom_6,DDS,0.0556,669.06,622.23,new,Consumer Cyclical,0.07,NYSE
 2026-10-01,conservative,mom_6,NVDA,0.055,230.72,214.57,new,Technology,0.07,NASDAQ
 2026-10-01,conservative,mom_6,CSCO,0.0549,108.37,101.08,held,Technology,0.0673,NASDAQ
+2026-10-30,aggressive,mom_3+stops,RBRK,0.2319,124.15,111.74,new,Technology,0.1,NYSE
+2026-10-30,aggressive,mom_3+stops,P,0.2048,126.98,114.28,breached,Technology,0.1,NYSE
+2026-10-30,aggressive,mom_3+stops,CAI,0.2014,34.33,32.53,held,Healthcare,0.0525,NASDAQ
+2026-10-30,aggressive,mom_3+stops,TEAM,0.1833,191.72,172.55,breached,Technology,0.1,NASDAQ
+2026-10-30,aggressive,mom_3+stops,TEM,0.1787,72.22,65.0,new,Healthcare,0.1,NASDAQ
+2026-10-30,balanced,mom_3,RRC,0.1404,54.63,50.26,new,Energy,0.08,NYSE
+2026-10-30,balanced,mom_3,SN,0.1363,208.0,191.36,new,Consumer Cyclical,0.08,NYSE
+2026-10-30,balanced,mom_3,EL,0.1259,109.23,100.49,new,Consumer Defensive,0.08,NYSE
+2026-10-30,balanced,mom_3,CRL,0.1198,359.41,330.66,new,Healthcare,0.08,NYSE
+2026-10-30,balanced,mom_3,ELF,0.1089,111.69,106.82,held,Consumer Defensive,0.0436,NYSE
+2026-10-30,balanced,mom_3,RBRK,0.0855,124.15,114.22,new,Technology,0.08,NYSE
+2026-10-30,balanced,mom_3,P,0.0755,126.98,116.82,breached,Technology,0.08,NYSE
+2026-10-30,balanced,mom_3,CAI,0.0743,34.33,33.25,held,Healthcare,0.0315,NASDAQ
+2026-10-30,balanced,mom_3,TEAM,0.0676,191.72,176.38,breached,Technology,0.08,NASDAQ
+2026-10-30,balanced,mom_3,TEM,0.0659,72.22,66.44,new,Healthcare,0.08,NASDAQ
+2026-10-30,conservative,mom_6,RS,0.0811,436.91,408.93,held,Basic Materials,0.064,NYSE
+2026-10-30,conservative,mom_6,AAPL,0.079,344.63,329.71,held,Technology,0.0433,NASDAQ
+2026-10-30,conservative,mom_6,EXPD,0.0777,198.85,187.75,held,Industrials,0.0558,NYSE
+2026-10-30,conservative,mom_6,XOM,0.0775,187.25,175.63,new,Energy,0.0621,NYSE
+2026-10-30,conservative,mom_6,CTAS,0.076,219.82,206.24,new,Industrials,0.0618,NASDAQ
+2026-10-30,conservative,mom_6,MNST,0.069,47.34,44.32,new,Consumer Defensive,0.0638,NASDAQ
+2026-10-30,conservative,mom_6,EOG,0.0659,165.54,154.35,new,Energy,0.0676,NYSE
+2026-10-30,conservative,mom_6,ALLE,0.0637,186.44,173.39,new,Industrials,0.07,NYSE
+2026-10-30,conservative,mom_6,WSM,0.0631,252.72,242.54,held,Consumer Cyclical,0.0403,NYSE
+2026-10-30,conservative,mom_6,ULTA,0.0619,640.43,595.6,new,Consumer Cyclical,0.07,NASDAQ
+2026-10-30,conservative,mom_6,NUE,0.0608,273.87,256.02,held,Basic Materials,0.0652,NYSE
+2026-10-30,conservative,mom_6,EXEL,0.0586,69.39,64.53,new,Healthcare,0.07,NASDAQ
+2026-10-30,conservative,mom_6,MEDP,0.0572,652.01,606.37,new,Healthcare,0.07,NASDAQ
+2026-10-30,conservative,mom_6,A,0.0554,174.87,168.78,held,Healthcare,0.0348,NYSE
+2026-10-30,conservative,mom_6,NTNX,0.0532,67.21,62.51,new,Technology,0.07,NASDAQ
