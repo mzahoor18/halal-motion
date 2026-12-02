@@ -307,7 +307,7 @@ MDLN,COMPLIANT,NASDAQ,Health Care Supplies
 MDLZ,QUESTIONABLE,NASDAQ,Packaged Foods & Meats
 MDT,COMPLIANT,NYSE,Health Care Equipment
 MEDP,COMPLIANT,NASDAQ,Life Sciences Tools & Services
-MFP,UNKNOWN,,
+MFP,COMPLIANT,NASDAQ,Industrial Machinery & Supplies & Components
 MHK,COMPLIANT,NYSE,Home Furnishings
 MIDD,COMPLIANT,NASDAQ,Industrial Machinery & Supplies & Components
 MKC,COMPLIANT,NYSE,Packaged Foods & Meats
@@ -499,7 +499,7 @@ VMRK,COMPLIANT,NYSE,Multi-Family Residential REITs
 VRSN,COMPLIANT,NASDAQ,Internet Services & Infrastructure
 VRT,COMPLIANT,NYSE,Electrical Components & Equipment
 VRTX,COMPLIANT,NASDAQ,Biotechnology
-VYLR,UNKNOWN,,
+VYLR,COMPLIANT,NYSE,Agricultural Products & Services
 W,NON_COMPLIANT,NYSE,Homefurnishing Retail
 WAB,COMPLIANT,NYSE,Construction Machinery & Heavy Transportation Equipment
 WAT,COMPLIANT,NYSE,Life Sciences Tools & Services

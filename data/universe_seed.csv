@@ -77,7 +77,7 @@ CAVA,mnzl
 CBRE,mnzl
 CDE,mnzl
 CDNS,both
-CDW,both
+CDW,mnzl
 CEG,spus
 CELH,mnzl
 CF,both
@@ -255,7 +255,6 @@ KHC,mnzl
 KLAC,both
 KMB,both
 KNX,mnzl
-KVUE,spus
 KVYO,mnzl
 LEA,mnzl
 LECO,mnzl
@@ -299,7 +298,7 @@ MHK,mnzl
 MIDD,mnzl
 MKC,both
 MLI,mnzl
-MLM,both
+MLM,mnzl
 MMM,both
 MNST,both
 MOD,mnzl
@@ -336,7 +335,7 @@ NVT,mnzl
 NXPI,spus
 NXT,mnzl
 ODFL,both
-OKTA,mnzl
+OKTA,both
 OLLI,mnzl
 ON,both
 ONON,mnzl
@@ -480,7 +479,7 @@ VMRK,mnzl
 VRSN,both
 VRT,both
 VRTX,both
-VYLR,mnzl
+VYLR,both
 W,mnzl
 WAB,both
 WAT,both
