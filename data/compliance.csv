@@ -26,7 +26,9 @@ ALLE,COMPLIANT,NYSE,Building Products
 ALNY,COMPLIANT,NASDAQ,Biotechnology
 AMAT,COMPLIANT,NASDAQ,Semiconductor Materials & Equipment
 AMD,COMPLIANT,NASDAQ,Semiconductors
+AMGN,NON_COMPLIANT,NASDAQ,Biotechnology
 AMKR,COMPLIANT,NASDAQ,Semiconductor Materials & Equipment
+AMTM,NON_COMPLIANT,NYSE,Research & Consulting Services
 ANET,COMPLIANT,NYSE,Communications Equipment
 AOS,COMPLIANT,NYSE,Building Products
 APA,NON_COMPLIANT,NASDAQ,Oil & Gas Exploration & Production
@@ -53,9 +55,11 @@ AWI,COMPLIANT,NYSE,Building Products
 AXSM,COMPLIANT,NASDAQ,Pharmaceuticals
 AYI,COMPLIANT,NYSE,Electrical Components & Equipment
 AZO,COMPLIANT,NYSE,Automotive Retail
+BBIO,COMPLIANT,NASDAQ,Biotechnology
 BBY,COMPLIANT,NYSE,Computer & Electronics Retail
 BDX,COMPLIANT,NYSE,Health Care Equipment
 BE,COMPLIANT,NYSE,Heavy Electrical Equipment
+BEP,NON_COMPLIANT,NYSE,Renewable Electricity
 BEPC,NON_COMPLIANT,NYSE,Renewable Electricity
 BFAM,COMPLIANT,NYSE,Education Services
 BG,NON_COMPLIANT,NYSE,Agricultural Products & Services
@@ -71,6 +75,7 @@ BRKR,COMPLIANT,NASDAQ,Life Sciences Tools & Services
 BROS,COMPLIANT,NYSE,Restaurants
 BSX,COMPLIANT,NYSE,Health Care Equipment
 BSY,COMPLIANT,NASDAQ,Application Software
+BTSG,NON_COMPLIANT,NASDAQ,Health Care  Services
 BURL,COMPLIANT,NYSE,Apparel Retail
 BWA,NON_COMPLIANT,NYSE,Automotive Parts & Equipment
 CAH,COMPLIANT,NYSE,Health Care Distributors
@@ -138,6 +143,7 @@ DLB,QUESTIONABLE,NYSE,Systems Software
 DLR,NON_COMPLIANT,NYSE,Data Center REITs
 DLTR,QUESTIONABLE,NASDAQ,Consumer Staples Merchandise Retail
 DOCN,NON_COMPLIANT,NYSE,Internet Services & Infrastructure
+DOCS,COMPLIANT,NYSE,Health Care Technology
 DOCU,COMPLIANT,NASDAQ,Application Software
 DOV,COMPLIANT,NYSE,Industrial Machinery & Supplies & Components
 DOW,NON_COMPLIANT,NYSE,Commodity Chemicals
@@ -148,6 +154,7 @@ DTM,NON_COMPLIANT,NYSE,Oil & Gas Storage & Transportation
 DUOL,QUESTIONABLE,NASDAQ,Education Services
 DVN,NON_COMPLIANT,NYSE,Oil & Gas Exploration & Production
 DXCM,COMPLIANT,NASDAQ,Health Care Equipment
+DY,NON_COMPLIANT,NYSE,Construction & Engineering
 EBAY,QUESTIONABLE,NASDAQ,Broadline Retail
 ECG,COMPLIANT,NYSE,Construction & Engineering
 ECL,COMPLIANT,NYSE,Specialty Chemicals
@@ -155,6 +162,7 @@ EFX,COMPLIANT,NYSE,Research & Consulting Services
 EGP,QUESTIONABLE,NYSE,Industrial REITs
 EHC,COMPLIANT,NYSE,Health Care Facilities
 EL,COMPLIANT,NYSE,Personal Care Products
+ELAN,NON_COMPLIANT,NYSE,Pharmaceuticals
 ELF,COMPLIANT,NYSE,Personal Care Products
 ELS,COMPLIANT,NYSE,Single-Family Residential REITs
 EME,COMPLIANT,NYSE,Construction & Engineering
@@ -181,9 +189,11 @@ FCN,QUESTIONABLE,NYSE,Research & Consulting Services
 FCX,NON_COMPLIANT,NYSE,Copper
 FDX,NON_COMPLIANT,NYSE,Air Freight & Logistics
 FDXF,NON_COMPLIANT,NYSE,Cargo Ground Transportation
+FER,NON_COMPLIANT,NASDAQ,Construction & Engineering
 FERG,COMPLIANT,NYSE,Trading Companies & Distributors
 FFIV,COMPLIANT,NASDAQ,Communications Equipment
 FICO,COMPLIANT,NYSE,Application Software
+FIG,COMPLIANT,NYSE,Application Software
 FIVE,QUESTIONABLE,NASDAQ,Other Specialty Retail
 FIX,COMPLIANT,NYSE,Construction & Engineering
 FLEX,COMPLIANT,NASDAQ,Electronic Manufacturing Services
@@ -208,6 +218,7 @@ GFS,COMPLIANT,NASDAQ,Semiconductors
 GGG,COMPLIANT,NYSE,Industrial Machinery & Supplies & Components
 GH,COMPLIANT,NASDAQ,Health Care  Services
 GILD,COMPLIANT,NASDAQ,Biotechnology
+GKOS,COMPLIANT,NYSE,Health Care Equipment
 GLW,COMPLIANT,NYSE,Electronic Components
 GLXY,NON_COMPLIANT,NASDAQ,Asset Management & Custody Banks
 GMED,COMPLIANT,NYSE,Health Care Equipment
@@ -223,9 +234,11 @@ GWW,COMPLIANT,NYSE,Trading Companies & Distributors
 GXO,NON_COMPLIANT,NYSE,Air Freight & Logistics
 HAL,COMPLIANT,NYSE,Oil & Gas Equipment & Services
 HALO,NON_COMPLIANT,NASDAQ,Biotechnology
+HAS,NON_COMPLIANT,NASDAQ,Leisure Products
 HAYW,NON_COMPLIANT,NYSE,Building Products
 HD,COMPLIANT,NYSE,Home Improvement Retail
 HL,NON_COMPLIANT,NYSE,Silver
+HON,NON_COMPLIANT,NASDAQ,Industrial Conglomerates
 HPQ,NON_COMPLIANT,NYSE,"Technology Hardware, Storage & Peripherals"
 HRB,COMPLIANT,NYSE,Specialized Consumer Services
 HSIC,NON_COMPLIANT,NASDAQ,Health Care Distributors
@@ -244,6 +257,7 @@ INIO,COMPLIANT,NASDAQ,Heavy Electrical Equipment
 INSM,NON_COMPLIANT,NASDAQ,Biotechnology
 IONQ,NON_COMPLIANT,NYSE,"Technology Hardware, Storage & Peripherals"
 IONS,NON_COMPLIANT,NASDAQ,Biotechnology
+IOT,COMPLIANT,NYSE,Application Software
 IP,NON_COMPLIANT,NYSE,Paper & Plastic Packaging Products & Materials
 IPGP,COMPLIANT,NASDAQ,Electronic Manufacturing Services
 IR,COMPLIANT,NYSE,Industrial Machinery & Supplies & Components
@@ -267,6 +281,7 @@ KMB,COMPLIANT,NASDAQ,Household Products
 KNX,COMPLIANT,NYSE,Cargo Ground Transportation
 KVUE,COMPLIANT,NYSE,Personal Care Products
 KVYO,COMPLIANT,NYSE,Application Software
+LB,COMPLIANT,NYSE,Real Estate Operating Companies
 LBRDA,NON_COMPLIANT,NASDAQ,Cable & Satellite
 LBRDK,NON_COMPLIANT,NASDAQ,Cable & Satellite
 LEA,NON_COMPLIANT,NYSE,Automotive Parts & Equipment
@@ -290,6 +305,7 @@ LPX,COMPLIANT,NYSE,Forest Products
 LRCX,COMPLIANT,NASDAQ,Semiconductor Materials & Equipment
 LSCC,QUESTIONABLE,NASDAQ,Semiconductors
 LSTR,COMPLIANT,NASDAQ,Cargo Ground Transportation
+LTH,QUESTIONABLE,NYSE,Leisure Facilities
 LULU,COMPLIANT,NASDAQ,"Apparel, Accessories & Luxury Goods"
 LUV,QUESTIONABLE,NYSE,Passenger Airlines
 LYFT,NON_COMPLIANT,NASDAQ,Passenger Ground Transportation
@@ -311,14 +327,17 @@ MFP,COMPLIANT,NASDAQ,Industrial Machinery & Supplies & Components
 MHK,COMPLIANT,NYSE,Home Furnishings
 MIDD,COMPLIANT,NASDAQ,Industrial Machinery & Supplies & Components
 MKC,COMPLIANT,NYSE,Packaged Foods & Meats
+MKSI,NON_COMPLIANT,NASDAQ,Semiconductor Materials & Equipment
 MLI,COMPLIANT,NYSE,Industrial Machinery & Supplies & Components
 MLM,COMPLIANT,NYSE,Construction Materials
 MMM,COMPLIANT,NYSE,Industrial Conglomerates
 MNST,COMPLIANT,NASDAQ,Soft Drinks & Non-alcoholic Beverages
 MOD,COMPLIANT,NYSE,Building Products
 MOS,NON_COMPLIANT,NYSE,Fertilizers & Agricultural Chemicals
+MPC,NON_COMPLIANT,NYSE,Oil & Gas Refining & Marketing
 MPWR,COMPLIANT,NASDAQ,Semiconductors
 MRK,COMPLIANT,NYSE,Pharmaceuticals
+MRNA,NON_COMPLIANT,NASDAQ,Biotechnology
 MRVL,COMPLIANT,NASDAQ,Semiconductors
 MSA,COMPLIANT,NYSE,Office Services & Supplies
 MSFT,NON_COMPLIANT,NASDAQ,Systems Software
@@ -342,6 +361,7 @@ NSC,COMPLIANT,NYSE,Rail Transportation
 NTAP,COMPLIANT,NASDAQ,"Technology Hardware, Storage & Peripherals"
 NTNX,COMPLIANT,NASDAQ,Application Software
 NTRA,COMPLIANT,NASDAQ,Biotechnology
+NTSK,COMPLIANT,NASDAQ,Systems Software
 NUE,COMPLIANT,NYSE,Steel
 NVDA,COMPLIANT,NASDAQ,Semiconductors
 NVR,COMPLIANT,NYSE,Homebuilding
@@ -349,8 +369,10 @@ NVST,NON_COMPLIANT,NYSE,Health Care Equipment
 NVT,COMPLIANT,NYSE,Electrical Components & Equipment
 NXPI,COMPLIANT,NASDAQ,Semiconductors
 NXT,COMPLIANT,NASDAQ,Electrical Components & Equipment
+OCTV,COMPLIANT,NASDAQ,Application Software
 ODFL,COMPLIANT,NASDAQ,Cargo Ground Transportation
 OKTA,COMPLIANT,NASDAQ,Internet Services & Infrastructure
+OLED,QUESTIONABLE,NASDAQ,Semiconductors
 OLLI,COMPLIANT,NASDAQ,Broadline Retail
 ON,COMPLIANT,NASDAQ,Semiconductors
 ONON,COMPLIANT,NYSE,Footwear
@@ -407,12 +429,14 @@ RKLB,QUESTIONABLE,NASDAQ,Aerospace & Defense
 RL,COMPLIANT,NYSE,"Apparel, Accessories & Luxury Goods"
 RMBS,COMPLIANT,NASDAQ,Semiconductors
 RMD,COMPLIANT,NYSE,Health Care Equipment
+RNG,NON_COMPLIANT,NYSE,Application Software
 ROK,COMPLIANT,NYSE,Electrical Components & Equipment
 ROL,COMPLIANT,NYSE,Environmental & Facilities Services
 ROP,NON_COMPLIANT,NASDAQ,Application Software
 ROST,COMPLIANT,NASDAQ,Apparel Retail
 RPM,COMPLIANT,NYSE,Specialty Chemicals
 RRC,COMPLIANT,NYSE,Oil & Gas Exploration & Production
+RRX,NON_COMPLIANT,NYSE,Electrical Components & Equipment
 RS,COMPLIANT,NYSE,Steel
 RSG,COMPLIANT,NYSE,Environmental & Facilities Services
 RVTY,COMPLIANT,NYSE,Life Sciences Tools & Services
@@ -425,8 +449,10 @@ SBUX,COMPLIANT,NASDAQ,Restaurants
 SCCO,QUESTIONABLE,NYSE,Copper
 SCI,NON_COMPLIANT,NYSE,Specialized Consumer Services
 SGI,COMPLIANT,NYSE,Home Furnishings
+SHOP,COMPLIANT,NASDAQ,Internet Services & Infrastructure
 SHW,COMPLIANT,NYSE,Specialty Chemicals
 SITE,COMPLIANT,NYSE,Trading Companies & Distributors
+SITM,QUESTIONABLE,NASDAQ,Semiconductors
 SLB,COMPLIANT,NYSE,Oil & Gas Equipment & Services
 SMCI,NON_COMPLIANT,NASDAQ,"Technology Hardware, Storage & Peripherals"
 SMMT,NON_COMPLIANT,NASDAQ,Biotechnology
@@ -453,12 +479,14 @@ SW,NON_COMPLIANT,NYSE,Paper & Plastic Packaging Products & Materials
 SWK,NON_COMPLIANT,NYSE,Industrial Machinery & Supplies & Components
 SWKS,COMPLIANT,NASDAQ,Semiconductors
 SYK,COMPLIANT,NYSE,Health Care Equipment
+SYM,COMPLIANT,NASDAQ,Industrial Machinery & Supplies & Components
 T,NON_COMPLIANT,NYSE,Integrated Telecommunication Services
 TEAM,COMPLIANT,NASDAQ,Application Software
 TECH,COMPLIANT,NASDAQ,Life Sciences Tools & Services
 TEL,COMPLIANT,NYSE,Electronic Manufacturing Services
 TEM,COMPLIANT,NASDAQ,Life Sciences Tools & Services
 TER,COMPLIANT,NASDAQ,Semiconductor Materials & Equipment
+TFX,COMPLIANT,NYSE,Health Care Equipment
 TGT,QUESTIONABLE,NYSE,Consumer Staples Merchandise Retail
 THO,COMPLIANT,NYSE,Automobile Manufacturers
 THRM,COMPLIANT,NASDAQ,Automotive Parts & Equipment
@@ -477,6 +505,7 @@ TTC,COMPLIANT,NYSE,Agricultural & Farm Machinery
 TTD,COMPLIANT,NASDAQ,Advertising
 TTEK,COMPLIANT,NASDAQ,Environmental & Facilities Services
 TWLO,COMPLIANT,NYSE,Internet Services & Infrastructure
+TWST,QUESTIONABLE,NASDAQ,Biotechnology
 TXN,COMPLIANT,NASDAQ,Semiconductors
 TYL,COMPLIANT,NYSE,Application Software
 UAL,NON_COMPLIANT,NASDAQ,Passenger Airlines
@@ -503,6 +532,8 @@ VYLR,COMPLIANT,NYSE,Agricultural Products & Services
 W,NON_COMPLIANT,NYSE,Homefurnishing Retail
 WAB,COMPLIANT,NYSE,Construction Machinery & Heavy Transportation Equipment
 WAT,COMPLIANT,NYSE,Life Sciences Tools & Services
+WCC,NON_COMPLIANT,NYSE,Trading Companies & Distributors
+WCN,COMPLIANT,NYSE,Environmental & Facilities Services
 WDAY,NON_COMPLIANT,NASDAQ,Application Software
 WDC,COMPLIANT,NASDAQ,"Technology Hardware, Storage & Peripherals"
 WELL,COMPLIANT,NYSE,Health Care REITs

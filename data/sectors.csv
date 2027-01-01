@@ -51,6 +51,7 @@ AWI,Industrials
 AXSM,Healthcare
 AYI,Industrials
 AZO,Consumer Cyclical
+BBIO,Healthcare
 BBY,Consumer Cyclical
 BDX,Healthcare
 BE,Industrials
@@ -134,6 +135,7 @@ DKS,Consumer Cyclical
 DLR,Real Estate
 DLTR,Consumer Defensive
 DOCN,Technology
+DOCS,Healthcare
 DOCU,Technology
 DOV,Industrials
 DOW,Basic Materials
@@ -178,6 +180,7 @@ FDXF,Industrials
 FERG,Industrials
 FFIV,Technology
 FICO,Technology
+FIG,Technology
 FIVE,Consumer Cyclical
 FIX,Industrials
 FLEX,Technology
@@ -201,6 +204,7 @@ GFS,Technology
 GGG,Industrials
 GH,Healthcare
 GILD,Healthcare
+GKOS,Healthcare
 GLW,Technology
 GLXY,Financial Services
 GMED,Healthcare
@@ -236,6 +240,7 @@ INGM,Technology
 INSM,Healthcare
 IONQ,Technology
 IONS,Healthcare
+IOT,Technology
 IP,Consumer Cyclical
 IPGP,Technology
 IR,Industrials
@@ -259,6 +264,7 @@ KMB,Consumer Defensive
 KNX,Industrials
 KVUE,Consumer Defensive
 KVYO,Technology
+LB,Energy
 LBRDA,Communication Services
 LBRDK,Communication Services
 LEA,Consumer Cyclical
@@ -333,6 +339,7 @@ NSC,Industrials
 NTAP,Technology
 NTNX,Technology
 NTRA,Healthcare
+NTSK,Technology
 NUE,Basic Materials
 NVDA,Technology
 NVR,Consumer Cyclical
@@ -416,6 +423,7 @@ SBUX,Consumer Cyclical
 SCCO,Basic Materials
 SCI,Consumer Cyclical
 SGI,Consumer Cyclical
+SHOP,Technology
 SHW,Basic Materials
 SITE,Industrials
 SLB,Energy
@@ -444,12 +452,14 @@ SW,Consumer Cyclical
 SWK,Industrials
 SWKS,Technology
 SYK,Healthcare
+SYM,Industrials
 T,Communication Services
 TEAM,Technology
 TECH,Healthcare
 TEL,Technology
 TEM,Healthcare
 TER,Technology
+TFX,Healthcare
 TGT,Consumer Defensive
 THO,Consumer Cyclical
 THRM,Consumer Cyclical
@@ -492,6 +502,7 @@ VRT,Industrials
 VRTX,Healthcare
 WAB,Industrials
 WAT,Healthcare
+WCN,Industrials
 WDAY,Technology
 WDC,Technology
 WELL,Real Estate

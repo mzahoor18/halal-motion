@@ -1,69 +1,72 @@
-Halal Motion — December 2026 picks (as of 2026-12-01)
+Halal Motion — January 2027 picks (as of 2026-12-31)
 
-Musaffa screen: 358/505 compliant. Excluded: ABBV (NYSE), ABNB (NASDAQ), ACN (NYSE), ADI (NASDAQ), ADM (NYSE), AGCO (NYSE), AHR (NYSE), APA (NASDAQ), APP (NASDAQ), APTV (NYSE), ARW (NYSE), ATO (NYSE), AU (NYSE), AUGO (NASDAQ), AUR (NASDAQ), AVT (NASDAQ), AVTR (NYSE), BEPC (NYSE), BG (NYSE), BIO (NYSE), BKNG (NASDAQ), BKR (NASDAQ), BWA (NYSE), CART (NASDAQ), CAVA (NYSE), CBRE (NYSE), CDE (NYSE), CEG (NASDAQ), CHWY (NYSE), CMG (NYSE), COO (NASDAQ), COP (NYSE), CRH (NYSE), CTSH (NASDAQ), CVNA (NYSE), DAL (NYSE), DGX (NYSE), DINO (NYSE), DLB (NYSE), DLR (NYSE), DLTR (NASDAQ), DOCN (NYSE), DOW (NYSE), DTM (NYSE), DUOL (NASDAQ), DVN (NYSE), EBAY (NASDAQ), EGP (NYSE), ESI (NYSE), EXPE (NASDAQ), FANG (NASDAQ), FCN (NYSE), FCX (NYSE), FDX (NYSE), FDXF (NYSE), FIVE (NASDAQ), FTAI (NASDAQ), G (NYSE), GFL (NYSE), GLXY (NASDAQ), GOOGL (NASDAQ), GSAT (NASDAQ), GTES (NYSE), GXO (NYSE), HALO (NASDAQ), HAYW (NYSE), HL (NYSE), HPQ (NYSE), HSIC (NASDAQ), IBM (NYSE), IFF (NYSE), INGM (NYSE), INSM (NASDAQ), IONS (NASDAQ), IP (NYSE), JAN (NYSE), JHX (NYSE), JLL (NYSE), KHC (NASDAQ), LEA (NYSE), LH (NYSE), LINE (NASDAQ), LITE (NASDAQ), LKQ (NASDAQ), LLYVA (NASDAQ), LLYVK (NASDAQ), LOAR (NYSE), LSCC (NASDAQ), LUV (NYSE), LYFT (NASDAQ), M (NYSE), MAR (NASDAQ), MBGL (NYSE), MDLZ (NASDAQ), MOS (NYSE), MSFT (NASDAQ), MSTR (NASDAQ), MTDR (NYSE), MTSI (NASDAQ), NEM (NYSE), NOV (NYSE), NOW (NYSE), NVST (NYSE), ORCL (NYSE), OVV (NYSE), OXY (NYSE), PAYC (NYSE), PCAR (NASDAQ), PEP (NASDAQ), PFE (NYSE), PINS (NYSE), PLD (NYSE), PPLI (NASDAQ), PSX (NYSE), PVH (NYSE), QXO (NYSE), RDDT (NYSE), REGN (NASDAQ), REXR (NYSE), RIVN (NASDAQ), ROP (NASDAQ), RYN (NYSE), SANM (NASDAQ), SCCO (NYSE), SCI (NYSE), SMCI (NASDAQ), SMMT (NASDAQ), SNA (NYSE), SNX (NYSE), SOLS (NASDAQ), SPCX (NASDAQ), SRE (NYSE), SUI (NYSE), SW (NYSE), SWK (NYSE), TGT (NYSE), TKR (NYSE), UAL (NASDAQ), UHS (NYSE), UTHR (NASDAQ), VIAV (NASDAQ), W (NYSE), WDAY (NASDAQ), WING (NASDAQ), WLK (NYSE), ZBH (NYSE), ZM (NASDAQ)
+Musaffa screen: 362/515 compliant. Excluded: ABBV (NYSE), ACN (NYSE), ADI (NASDAQ), ADM (NYSE), AGCO (NYSE), AHR (NYSE), AMGN (NASDAQ), AMTM (NYSE), APA (NASDAQ), APP (NASDAQ), APTV (NYSE), ARW (NYSE), ATO (NYSE), AU (NYSE), AUR (NASDAQ), AVT (NASDAQ), AVTR (NYSE), BEP (NYSE), BIO (NYSE), BKNG (NASDAQ), BKR (NASDAQ), BMNR (NYSE), BTSG (NASDAQ), BWA (NYSE), CART (NASDAQ), CAVA (NYSE), CBRE (NYSE), CDE (NYSE), CEG (NASDAQ), CHWY (NYSE), CMG (NYSE), COO (NASDAQ), COP (NYSE), CRH (NYSE), CTSH (NASDAQ), CVNA (NYSE), DAL (NYSE), DGX (NYSE), DINO (NYSE), DLR (NYSE), DLTR (NASDAQ), DOCN (NYSE), DOW (NYSE), DTM (NYSE), DUOL (NASDAQ), DVN (NYSE), DY (NYSE), EBAY (NASDAQ), EGP (NYSE), ELAN (NYSE), ESI (NYSE), EXPE (NASDAQ), FANG (NASDAQ), FCN (NYSE), FCX (NYSE), FDXF (NYSE), FER (NASDAQ), FIVE (NASDAQ), FTAI (NASDAQ), G (NYSE), GOOGL (NASDAQ), GSAT (NASDAQ), GTES (NYSE), GXO (NYSE), HAS (NASDAQ), HAYW (NYSE), HL (NYSE), HON (NASDAQ), HPQ (NYSE), HSIC (NASDAQ), IBM (NYSE), IFF (NYSE), INGM (NYSE), INSM (NASDAQ), IONQ (NYSE), IONS (NASDAQ), IP (NYSE), JAN (NYSE), JHX (NYSE), JLL (NYSE), KHC (NASDAQ), LEA (NYSE), LH (NYSE), LITE (NASDAQ), LKQ (NASDAQ), LLYVA (NASDAQ), LLYVK (NASDAQ), LSCC (NASDAQ), LTH (NYSE), LUV (NYSE), LYFT (NASDAQ), M (NYSE), MAR (NASDAQ), MBGL (NYSE), MDLZ (NASDAQ), MKSI (NASDAQ), MOS (NYSE), MPC (NYSE), MRNA (NASDAQ), MSFT (NASDAQ), MTSI (NASDAQ), NEM (NYSE), NOV (NYSE), NOW (NYSE), NVST (NYSE), OLED (NASDAQ), ORCL (NYSE), OVV (NYSE), OXY (NYSE), PAYC (NYSE), PCAR (NASDAQ), PEP (NASDAQ), PFE (NYSE), PINS (NYSE), PLD (NYSE), PPLI (NASDAQ), PSX (NYSE), PVH (NYSE), QXO (NYSE), RDDT (NYSE), REGN (NASDAQ), REXR (NYSE), RIVN (NASDAQ), RNG (NYSE), ROP (NASDAQ), RRX (NYSE), RYN (NYSE), SANM (NASDAQ), SCCO (NYSE), SCI (NYSE), SITM (NASDAQ), SMCI (NASDAQ), SMMT (NASDAQ), SNA (NYSE), SNX (NYSE), SOLS (NASDAQ), SRE (NYSE), SUI (NYSE), SW (NYSE), SWK (NYSE), TGT (NYSE), TKR (NYSE), TWST (NASDAQ), UAL (NASDAQ), UTHR (NASDAQ), VIAV (NASDAQ), W (NYSE), WCC (NYSE), WDAY (NASDAQ), WING (NASDAQ), WLK (NYSE), ZBH (NYSE), ZM (NASDAQ)
 
 Business-activity screen excluded: VIK (NYSE)
 
-Aggressive — top 5, concentrated  [model: SROC (3-month)]
-   1. COLM   (NASDAQ )  34.5%  posted $77.94  last $77.94 (+0.0%)  sell at $70.15 (−10.0%)  [held]
-   2. EPAM   (NYSE   )  18.4%  posted $163.07  last $163.07 (+0.0%)  sell at $146.76 (−10.0%)  [held]
-   3. PTC    (NASDAQ )  18.2%  posted $196.35  last $196.35 (+0.0%)  sell at $180.64 (−8.0%)  [NEW]
-   4. OKTA   (NASDAQ )  14.8%  posted $206.28  last $206.28 (+0.0%)  sell at $185.65 (−10.0%)  [NEW]
-   5. RBLX   (NYSE   )  14.1%  posted $58.03  last $58.03 (+0.0%)  sell at $52.23 (−10.0%)  [held]
+Aggressive — top 5, concentrated  [model: 3-month momentum]
+   1. GKOS   (NYSE   )  22.9%  posted $273.18  last $273.18 (+0.0%)  sell at $251.85 (−7.8%)  [held]
+   2. S      (NYSE   )  20.7%  posted $39.29  last $39.29 (+0.0%)  sell at $35.36 (−10.0%)  [NEW]
+   3. ZS     (NASDAQ )  20.6%  posted $301.12  last $301.12 (+0.0%)  sell at $273.95 (−9.0%)  [held]
+   4. RBLX   (NYSE   )  19.0%  posted $58.03  last $78.70 (+35.6%)  sell at $71.15 (−9.6%)  [held]
+   5. NTSK   (NASDAQ )  16.8%  posted $43.72  last $43.72 (+0.0%)  sell at $40.39 (−7.6%)  [held]
 
-Balanced — top 10, sector-capped  [model: 3-month momentum]
-   1. COLM   (NASDAQ )  15.1%  posted $77.94  last $77.94 (+0.0%)  sell at $71.70 (−8.0%)  [held]
-   2. ACM    (NYSE   )  12.2%  posted $85.09  last $85.09 (+0.0%)  sell at $78.28 (−8.0%)  [NEW]
-   3. SN     (NYSE   )  11.7%  posted $240.42  last $240.42 (+0.0%)  sell at $221.19 (−8.0%)  [NEW]
-   4. IDXX   (NASDAQ )  11.3%  posted $709.84  last $709.84 (+0.0%)  sell at $653.05 (−8.0%)  [held]
-   5. OLLI   (NASDAQ )  10.2%  posted $94.36  last $94.36 (+0.0%)  sell at $86.81 (−8.0%)  [held]
-   6. PCOR   (NYSE   )   9.0%  posted $79.71  last $79.71 (+0.0%)  sell at $73.33 (−8.0%)  [NEW]
-   7. CROX   (NASDAQ )   8.9%  posted $162.03  last $162.03 (+0.0%)  sell at $149.07 (−8.0%)  [held]
-   8. EPAM   (NYSE   )   8.1%  posted $163.07  last $163.07 (+0.0%)  sell at $150.02 (−8.0%)  [held]
-   9. ZS     (NASDAQ )   7.4%  posted $257.89  last $257.89 (+0.0%)  sell at $237.26 (−8.0%)  [held]
-  10. RBLX   (NYSE   )   6.2%  posted $58.03  last $58.03 (+0.0%)  sell at $53.39 (−8.0%)  [held]
+Balanced — top 10, sector-capped  [model: Learned blend (ridge)]
+   1. TSLA   (NASDAQ )  13.5%  posted $389.99  last $389.99 (+0.0%)  sell at $358.79 (−8.0%)  [STOP ALREADY HIT]
+   2. CTVA   (NYSE   )  13.3%  posted $7.50  last $7.50 (+0.0%)  sell at $6.90 (−8.0%)  [NEW]
+   3. DKS    (NYSE   )  11.0%  posted $121.95  last $121.95 (+0.0%)  sell at $112.19 (−8.0%)  [NEW]
+   4. BRKR   (NASDAQ )  10.9%  posted $55.89  last $55.89 (+0.0%)  sell at $51.42 (−8.0%)  [NEW]
+   5. HUBS   (NYSE   )  10.1%  posted $159.32  last $159.32 (+0.0%)  sell at $146.57 (−8.0%)  [NEW]
+   6. FICO   (NYSE   )  10.0%  posted $599.32  last $599.32 (+0.0%)  sell at $551.37 (−8.0%)  [NEW]
+   7. AEIS   (NASDAQ )   9.5%  posted $214.83  last $214.83 (+0.0%)  sell at $197.64 (−8.0%)  [NEW]
+   8. IESC   (NASDAQ )   8.4%  posted $168.00  last $168.00 (+0.0%)  sell at $154.56 (−8.0%)  [NEW]
+   9. SMTC   (NASDAQ )   6.9%  posted $106.19  last $106.19 (+0.0%)  sell at $97.69 (−8.0%)  [NEW]
+  10. BE     (NYSE   )   6.4%  posted $205.54  last $205.54 (+0.0%)  sell at $189.10 (−8.0%)  [NEW]
 
-Conservative — top 15, low-volatility, sector-capped  [model: 6-month momentum]
-   1. PG     (NYSE   )  10.0%  posted $172.02  last $172.02 (+0.0%)  sell at $162.49 (−5.5%)  [held]
-   2. WELL   (NYSE   )   8.7%  posted $241.99  last $241.99 (+0.0%)  sell at $226.45 (−6.4%)  [held]
-   3. VLTO   (NYSE   )   8.5%  posted $117.28  last $117.28 (+0.0%)  sell at $109.07 (−7.0%)  [held]
-   4. BDX    (NYSE   )   7.8%  posted $213.43  last $213.43 (+0.0%)  sell at $198.80 (−6.9%)  [held]
-   5. TTEK   (NASDAQ )   6.8%  posted $36.73  last $36.73 (+0.0%)  sell at $34.16 (−7.0%)  [NEW]
-   6. ALLE   (NYSE   )   6.5%  posted $186.44  last $189.95 (+1.9%)  sell at $176.75 (−7.0%)  [held]
-   7. TSCO   (NASDAQ )   6.3%  posted $38.61  last $38.61 (+0.0%)  sell at $35.91 (−7.0%)  [NEW]
-   8. ULTA   (NASDAQ )   6.3%  posted $640.43  last $644.64 (+0.7%)  sell at $599.52 (−7.0%)  [held]
-   9. TECH   (NASDAQ )   6.3%  posted $72.99  last $72.99 (+0.0%)  sell at $69.34 (−5.0%)  [NEW]
-  10. CLX    (NYSE   )   6.1%  posted $108.91  last $108.91 (+0.0%)  sell at $101.29 (−7.0%)  [held]
-  11. GRMN   (NYSE   )   5.7%  posted $292.72  last $292.72 (+0.0%)  sell at $272.23 (−7.0%)  [held]
-  12. BBY    (NYSE   )   5.4%  posted $103.59  last $103.59 (+0.0%)  sell at $96.34 (−7.0%)  [held]
-  13. BSY    (NASDAQ )   5.3%  posted $42.28  last $42.28 (+0.0%)  sell at $39.32 (−7.0%)  [NEW]
-  14. RVTY   (NYSE   )   5.2%  posted $152.00  last $152.00 (+0.0%)  sell at $141.36 (−7.0%)  [held]
-  15. TYL    (NYSE   )   5.1%  posted $411.04  last $411.04 (+0.0%)  sell at $382.27 (−7.0%)  [NEW]
+Conservative — top 15, low-volatility, sector-capped  [model: Learned blend (ridge)]
+   1. EXEL   (NASDAQ )   7.9%  posted $67.17  last $67.17 (+0.0%)  sell at $62.72 (−6.6%)  [NEW]
+   2. DHR    (NYSE   )   7.3%  posted $236.33  last $236.33 (+0.0%)  sell at $224.81 (−4.9%)  [held]
+   3. RL     (NYSE   )   7.3%  posted $368.18  last $368.18 (+0.0%)  sell at $342.41 (−7.0%)  [NEW]
+   4. ASND   (NASDAQ )   7.3%  posted $256.65  last $256.65 (+0.0%)  sell at $238.94 (−6.9%)  [STOP ALREADY HIT]
+   5. RBA    (NYSE   )   6.9%  posted $89.68  last $89.68 (+0.0%)  sell at $84.38 (−5.9%)  [NEW]
+   6. MSM    (NYSE   )   6.6%  posted $118.63  last $118.63 (+0.0%)  sell at $110.33 (−7.0%)  [NEW]
+   7. AR     (NYSE   )   6.6%  posted $33.41  last $33.41 (+0.0%)  sell at $31.07 (−7.0%)  [STOP ALREADY HIT]
+   8. NUE    (NYSE   )   6.6%  posted $273.97  last $273.97 (+0.0%)  sell at $263.43 (−3.9%)  [held]
+   9. TYL    (NYSE   )   6.4%  posted $411.04  last $415.72 (+1.1%)  sell at $396.36 (−4.7%)  [held]
+  10. STLD   (NASDAQ )   6.4%  posted $222.26  last $222.26 (+0.0%)  sell at $206.70 (−7.0%)  [NEW]
+  11. BSY    (NASDAQ )   6.3%  posted $35.93  last $35.93 (+0.0%)  sell at $33.41 (−7.0%)  [NEW]
+  12. BBY    (NYSE   )   6.3%  posted $93.44  last $93.44 (+0.0%)  sell at $86.90 (−7.0%)  [NEW]
+  13. WSM    (NYSE   )   6.3%  posted $169.42  last $169.42 (+0.0%)  sell at $157.56 (−7.0%)  [NEW]
+  14. CSCO   (NASDAQ )   6.0%  posted $134.31  last $134.31 (+0.0%)  sell at $124.91 (−7.0%)  [NEW]
+  15. PNR    (NYSE   )   6.0%  posted $63.99  last $63.99 (+0.0%)  sell at $59.51 (−7.0%)  [NEW]
 
 How past picks have actually done (buy-and-hold to today, stops not simulated):
-  Conservative  posted 2026-10-30 (32d):  picks -5.2%  ·  SPY -2.2%  ·  vs SPY -3.0%
-  Balanced      posted 2026-10-30 (32d):  picks -6.1%  ·  SPY -2.2%  ·  vs SPY -3.9%
-  Aggressive    posted 2026-10-30 (32d):  picks -23.4%  ·  SPY -2.2%  ·  vs SPY -21.2%
-  Conservative  posted 2026-10-01 (61d):  picks -5.2%  ·  SPY -3.3%  ·  vs SPY -2.0%
-  Balanced      posted 2026-10-01 (61d):  picks -7.3%  ·  SPY -3.3%  ·  vs SPY -4.0%
-  Aggressive    posted 2026-10-01 (61d):  picks -16.9%  ·  SPY -3.3%  ·  vs SPY -13.7%
-  Conservative  posted 2026-09-01 (91d):  picks +1.4%  ·  SPY -2.7%  ·  vs SPY +4.1%
-  Balanced      posted 2026-09-01 (91d):  picks -5.2%  ·  SPY -2.7%  ·  vs SPY -2.5%
-  Aggressive    posted 2026-09-01 (91d):  picks -2.8%  ·  SPY -2.7%  ·  vs SPY -0.1%
-  Conservative  posted 2026-08-28 (95d):  picks +1.2%  ·  SPY -3.7%  ·  vs SPY +4.9%
-  Balanced      posted 2026-08-28 (95d):  picks -10.7%  ·  SPY -3.7%  ·  vs SPY -7.0%
-  Aggressive    posted 2026-08-28 (95d):  picks +4.2%  ·  SPY -3.7%  ·  vs SPY +8.0%
-  Conservative  posted 2026-08-19 (104d):  picks -1.1%  ·  SPY -3.7%  ·  vs SPY +2.5%
-  Balanced      posted 2026-08-19 (104d):  picks +0.8%  ·  SPY -3.7%  ·  vs SPY +4.5%
-  Aggressive    posted 2026-08-19 (104d):  picks -2.2%  ·  SPY -3.7%  ·  vs SPY +1.5%
-  Conservative  posted 2026-08-03 (120d):  picks -6.1%  ·  SPY -2.2%  ·  vs SPY -3.9%
-  Balanced      posted 2026-08-03 (120d):  picks -13.4%  ·  SPY -2.2%  ·  vs SPY -11.2%
-  Aggressive    posted 2026-08-03 (120d):  picks -0.4%  ·  SPY -2.2%  ·  vs SPY +1.8%
-  Conservative  posted 2026-07-31 (123d):  picks -5.2%  ·  SPY -0.8%  ·  vs SPY -4.4%
-  Balanced      posted 2026-07-31 (123d):  picks -3.1%  ·  SPY -0.8%  ·  vs SPY -2.3%
-  Aggressive    posted 2026-07-31 (123d):  picks -1.8%  ·  SPY -0.8%  ·  vs SPY -1.0%
-  Focused       posted 2024-04-24 (951d):  picks +45.3%  ·  SPY +50.5%  ·  vs SPY -5.2%
-  Balanced      posted 2024-04-24 (951d):  picks +21.6%  ·  SPY +50.5%  ·  vs SPY -28.9%
+  Conservative  posted 2026-12-01 (30d):  picks -3.1%  ·  SPY -1.8%  ·  vs SPY -1.3%
+  Balanced      posted 2026-12-01 (30d):  picks -1.3%  ·  SPY -1.8%  ·  vs SPY +0.5%
+  Aggressive    posted 2026-12-01 (30d):  picks +2.4%  ·  SPY -1.8%  ·  vs SPY +4.2%
+  Conservative  posted 2026-10-30 (62d):  picks -6.4%  ·  SPY -4.0%  ·  vs SPY -2.5%
+  Balanced      posted 2026-10-30 (62d):  picks -5.9%  ·  SPY -4.0%  ·  vs SPY -1.9%
+  Aggressive    posted 2026-10-30 (62d):  picks -8.9%  ·  SPY -4.0%  ·  vs SPY -5.0%
+  Conservative  posted 2026-10-01 (91d):  picks -5.2%  ·  SPY -5.0%  ·  vs SPY -0.2%
+  Balanced      posted 2026-10-01 (91d):  picks -13.4%  ·  SPY -5.0%  ·  vs SPY -8.4%
+  Aggressive    posted 2026-10-01 (91d):  picks -13.1%  ·  SPY -5.0%  ·  vs SPY -8.1%
+  Conservative  posted 2026-09-01 (121d):  picks +4.1%  ·  SPY -4.5%  ·  vs SPY +8.6%
+  Balanced      posted 2026-09-01 (121d):  picks -7.7%  ·  SPY -4.5%  ·  vs SPY -3.2%
+  Aggressive    posted 2026-09-01 (121d):  picks -7.0%  ·  SPY -4.5%  ·  vs SPY -2.5%
+  Conservative  posted 2026-08-28 (125d):  picks +5.0%  ·  SPY -5.4%  ·  vs SPY +10.4%
+  Balanced      posted 2026-08-28 (125d):  picks -15.0%  ·  SPY -5.4%  ·  vs SPY -9.6%
+  Aggressive    posted 2026-08-28 (125d):  picks +1.0%  ·  SPY -5.4%  ·  vs SPY +6.4%
+  Conservative  posted 2026-08-19 (134d):  picks +2.0%  ·  SPY -5.4%  ·  vs SPY +7.4%
+  Balanced      posted 2026-08-19 (134d):  picks +1.2%  ·  SPY -5.4%  ·  vs SPY +6.6%
+  Aggressive    posted 2026-08-19 (134d):  picks -5.5%  ·  SPY -5.4%  ·  vs SPY -0.1%
+  Conservative  posted 2026-08-03 (150d):  picks -5.8%  ·  SPY -4.0%  ·  vs SPY -1.9%
+  Balanced      posted 2026-08-03 (150d):  picks -19.1%  ·  SPY -4.0%  ·  vs SPY -15.2%
+  Aggressive    posted 2026-08-03 (150d):  picks +20.2%  ·  SPY -4.0%  ·  vs SPY +24.2%
+  Conservative  posted 2026-07-31 (153d):  picks -5.1%  ·  SPY -2.6%  ·  vs SPY -2.5%
+  Balanced      posted 2026-07-31 (153d):  picks -4.2%  ·  SPY -2.6%  ·  vs SPY -1.6%
+  Aggressive    posted 2026-07-31 (153d):  picks +15.6%  ·  SPY -2.6%  ·  vs SPY +18.2%
+  Focused       posted 2024-04-24 (981d):  picks +55.5%  ·  SPY +47.8%  ·  vs SPY +7.6%
+  Balanced      posted 2024-04-24 (981d):  picks +25.6%  ·  SPY +47.8%  ·  vs SPY -22.3%
 
 Sell levels are advisory trailing stops, capped at 10% below the recent high.
 The bracketed % is how far the stock must fall from today's price to trigger it.

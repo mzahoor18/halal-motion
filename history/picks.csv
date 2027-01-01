@@ -311,3 +311,33 @@ run_date,track,variant,ticker,weight,price,stop,status,sector,stop_drop_pct,exch
 2026-12-01,conservative,mom_6,BSY,0.0529,42.28,39.32,new,Technology,0.07,NASDAQ
 2026-12-01,conservative,mom_6,RVTY,0.0519,152.0,141.36,held,Healthcare,0.07,NYSE
 2026-12-01,conservative,mom_6,TYL,0.0513,411.04,382.27,new,Technology,0.07,NYSE
+2026-12-31,aggressive,mom_3,GKOS,0.2291,273.18,251.85,held,Healthcare,0.0781,NYSE
+2026-12-31,aggressive,mom_3,S,0.207,39.29,35.36,new,Technology,0.1,NYSE
+2026-12-31,aggressive,mom_3,ZS,0.2058,301.12,273.95,held,Technology,0.0902,NASDAQ
+2026-12-31,aggressive,mom_3,RBLX,0.1904,78.7,71.15,held,Communication Services,0.096,NYSE
+2026-12-31,aggressive,mom_3,NTSK,0.1677,43.72,40.39,held,Technology,0.0761,NASDAQ
+2026-12-31,balanced,ml_ridge,TSLA,0.1348,389.99,358.79,breached,Consumer Cyclical,0.08,NASDAQ
+2026-12-31,balanced,ml_ridge,CTVA,0.1326,7.5,6.9,new,Basic Materials,0.08,NYSE
+2026-12-31,balanced,ml_ridge,DKS,0.1101,121.95,112.19,new,Consumer Cyclical,0.08,NYSE
+2026-12-31,balanced,ml_ridge,BRKR,0.1093,55.89,51.42,new,Healthcare,0.08,NASDAQ
+2026-12-31,balanced,ml_ridge,HUBS,0.1011,159.32,146.57,new,Technology,0.08,NYSE
+2026-12-31,balanced,ml_ridge,FICO,0.1,599.32,551.37,new,Technology,0.08,NYSE
+2026-12-31,balanced,ml_ridge,AEIS,0.0947,214.83,197.64,new,Industrials,0.08,NASDAQ
+2026-12-31,balanced,ml_ridge,IESC,0.0842,168.0,154.56,new,Industrials,0.08,NASDAQ
+2026-12-31,balanced,ml_ridge,SMTC,0.0693,106.19,97.69,new,Technology,0.08,NASDAQ
+2026-12-31,balanced,ml_ridge,BE,0.0639,205.54,189.1,new,Industrials,0.08,NYSE
+2026-12-31,conservative,ml_ridge,EXEL,0.0793,67.17,62.72,new,Healthcare,0.0662,NASDAQ
+2026-12-31,conservative,ml_ridge,DHR,0.0733,236.33,224.81,held,Healthcare,0.0487,NYSE
+2026-12-31,conservative,ml_ridge,RL,0.0729,368.18,342.41,new,Consumer Cyclical,0.07,NYSE
+2026-12-31,conservative,ml_ridge,ASND,0.0727,256.65,238.94,breached,Healthcare,0.069,NASDAQ
+2026-12-31,conservative,ml_ridge,RBA,0.0685,89.68,84.38,new,Industrials,0.0591,NYSE
+2026-12-31,conservative,ml_ridge,MSM,0.0659,118.63,110.33,new,Industrials,0.07,NYSE
+2026-12-31,conservative,ml_ridge,AR,0.0658,33.41,31.07,breached,Energy,0.07,NYSE
+2026-12-31,conservative,ml_ridge,NUE,0.0655,273.97,263.43,held,Basic Materials,0.0385,NYSE
+2026-12-31,conservative,ml_ridge,TYL,0.0642,415.72,396.36,held,Technology,0.0466,NYSE
+2026-12-31,conservative,ml_ridge,STLD,0.0638,222.26,206.7,new,Basic Materials,0.07,NASDAQ
+2026-12-31,conservative,ml_ridge,BSY,0.0634,35.93,33.41,new,Technology,0.07,NASDAQ
+2026-12-31,conservative,ml_ridge,BBY,0.0629,93.44,86.9,new,Consumer Cyclical,0.07,NYSE
+2026-12-31,conservative,ml_ridge,WSM,0.0627,169.42,157.56,new,Consumer Cyclical,0.07,NYSE
+2026-12-31,conservative,ml_ridge,CSCO,0.0596,134.31,124.91,new,Technology,0.07,NASDAQ
+2026-12-31,conservative,ml_ridge,PNR,0.0596,63.99,59.51,new,Industrials,0.07,NYSE
